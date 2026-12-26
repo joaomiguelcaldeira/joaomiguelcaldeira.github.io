@@ -10,19 +10,11 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: 'SmartPenny',
+    title: 'reopen-sessions',
     description:
-      'Personal-finance web app: a unified dashboard for spending and investments, smart invoice/receipt parsing with automatic categorization (DQA), and budget management with real-time tracking.',
-    tags: ['FastAPI', 'React', 'LLMs', 'OCR', 'Vercel', 'GCP'],
-    locked: 'Private project',
-    featured: true,
-  },
-  {
-    title: 'Portfolio v2',
-    description:
-      'This very website, built with Astro: full-screen scroll-snap sections, an interactive particle backdrop and a tabbed experience timeline.',
-    tags: ['Astro', 'CSS', 'JavaScript'],
-    link: 'https://github.com/joaomiguelcaldeira/joaomiguelcaldeira.github.io',
+      'A Claude Code plugin that restores your sessions after a restart: type claude, pick the ones you want, and each opens in its own terminal tab, in its own folder, with its conversation.',
+    tags: ['TypeScript', 'Claude Code'],
+    link: 'https://github.com/joaomiguelcaldeira/reopen-sessions',
     linkLabel: 'View on GitHub',
     featured: true,
   },
@@ -36,19 +28,13 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    title: 'Slopwatch',
+    title: 'Portfolio v2',
     description:
-      'Tracks AI-slop indicators (CLAUDE.md, .cursor, AGENTS.md) across open-source GitHub repos. Built a ~280k-repo dataset with full metadata, an enrichment pipeline and ongoing snapshot refresh.',
-    tags: ['Next.js', 'QStash', 'Vercel', 'GitHub API'],
-    locked: 'Private / archived',
-  },
-  {
-    title: 'Portfolio v1',
-    description:
-      'My first portfolio: a single-page scrolling site built from scratch with vanilla HTML, CSS and JavaScript. Where I first explored front-end design.',
-    tags: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
-    link: 'https://github.com/joaomiguelcaldeira/portfolio-v1',
+      'This very website, built with Astro: full-screen scroll-snap sections, an interactive particle backdrop and a tabbed experience timeline.',
+    tags: ['Astro', 'CSS', 'JavaScript'],
+    link: 'https://github.com/joaomiguelcaldeira/joaomiguelcaldeira.github.io',
     linkLabel: 'View on GitHub',
+    featured: true,
   },
   {
     title: 'Vertex Capacity Graph',
@@ -59,19 +45,19 @@ export const projects: Project[] = [
     linkLabel: 'View on GitHub',
   },
   {
-    title: 'MST with Union-Find',
-    description:
-      "Maximum connectivity at minimum cost for a transportation network: Kruskal's algorithm finding the minimum spanning tree using a Union-Find (by rank) data structure.",
-    tags: ['C', 'Graphs', 'MST', 'Union-Find'],
-    link: 'https://github.com/joaomiguelcaldeira/MST-Union-Find',
-    linkLabel: 'View on GitHub',
-  },
-  {
     title: 'Circular String Linearization',
     description:
       "Finds the smallest lexicographic cyclic rotation of a string in linear time by building a Suffix Tree with Ukkonen's algorithm.",
     tags: ['C', 'Suffix Tree'],
     link: 'https://github.com/joaomiguelcaldeira/Circular-String-Linearization',
+    linkLabel: 'View on GitHub',
+  },
+  {
+    title: 'MST with Union-Find',
+    description:
+      "Maximum connectivity at minimum cost for a transportation network: Kruskal's algorithm finding the minimum spanning tree using a Union-Find (by rank) data structure.",
+    tags: ['C', 'Graphs', 'MST', 'Union-Find'],
+    link: 'https://github.com/joaomiguelcaldeira/MST-Union-Find',
     linkLabel: 'View on GitHub',
   },
 ];
