@@ -6,7 +6,7 @@ sections and an interactive constellation backdrop.
 **Live:** https://joaomiguelcaldeira.github.io
 
 ## Sections
-- **Home** — intro, rotating role, résumé & contact CTAs
+- **Home** — intro, rotating role & contact button
 - **About** — animated terminal bio + categorized tech stack
 - **Experience** — timeline of roles & education
 - **Projects** — featured work, expandable to the full list
@@ -28,7 +28,7 @@ npm run preview  # preview the production build
 
 ## Content
 Experience and projects live as typed data in `src/data/` — edit those files
-to add or update entries. Images and the résumé PDF live in `public/`.
+to add or update entries. Images live in `public/`.
 
 ## Deployment
 Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the
